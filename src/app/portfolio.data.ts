@@ -4,20 +4,29 @@ export interface Link {
 }
 export const publications = [
   {
-    title: 'Improving the Methods of Iris Recognition In Less Cooperative Environments',
-    authors: ['Saad Kabir Uddin', 'Sim Hiew Moi'],
-    venue: 'UTM Computing Proceedings: Innovations in Computing Technology and Applications',
-    citation: 'vol. 6, pp. 71–76, 2024.',
-    type: 'Proceedings',
+    title: 'ResiliLoop: Dual-Layer Detection and Mitigation of Sensor Spoofing in Networked Controllers',
+    authors: ['Saad Kabir Uddin', 'Raihan Islam Arnob'],
+    venue: 'arXiv',
+    citation: 'arXiv:2612.00413 [cs.CR], 2026.',
+    type: 'Preprint',
+    links: [{ label: 'arXiv', url: 'https://arxiv.org/abs/2612.00413' }],
+  },
+  {
+    title:
+      'Explainable and CPU-Efficient Brain Tumor Classification from MRI Using Two-Phase EfficientNetB3 Fine-Tuning',
+    authors: [
+      'Deepro Das',
+      'Saad Kabir Uddin',
+      'Mohammad Alauddin',
+      'Bornali Sarker',
+      'Thasnim Akhter',
+    ],
+    venue: 'arXiv',
+    citation: 'arXiv:2611.24440 [cs.CV], 2026.',
+    type: 'Preprint',
     links: [
-      {
-        label: 'Paper (PDF)',
-        url: 'https://comp.utm.my/proceeding/wp-content/uploads/sites/2658/2025/01/12-Saad_Sim-Proc24-Iris.pdf',
-      },
-      {
-        label: 'Google Scholar',
-        url: 'https://scholar.google.com/citations?view_op=view_citation&hl=en&user=wttp814AAAAJ&authuser=1&citation_for_view=wttp814AAAAJ:u5HHmVD_uO8C',
-      },
+      { label: 'arXiv', url: 'https://arxiv.org/abs/2611.24440' },
+      { label: 'PDF', url: 'https://arxiv.org/pdf/2611.24440' },
     ],
   },
   {
@@ -36,21 +45,20 @@ export const publications = [
     ],
   },
   {
-    title:
-      'Explainable and CPU-Efficient Brain Tumor Classification from MRI Using Two-Phase EfficientNetB3 Fine-Tuning',
-    authors: [
-      'Deepro Das',
-      'Saad Kabir Uddin',
-      'Mohammad Alauddin',
-      'Bornali Sarker',
-      'Thasnim Akhter',
-    ],
-    venue: 'arXiv',
-    citation: 'arXiv:2611.24440 [cs.CV], 2026.',
-    type: 'Preprint',
+    title: 'Improving the Methods of Iris Recognition In Less Cooperative Environments',
+    authors: ['Saad Kabir Uddin', 'Sim Hiew Moi'],
+    venue: 'UTM Computing Proceedings: Innovations in Computing Technology and Applications',
+    citation: 'vol. 6, pp. 71–76, 2024.',
+    type: 'Proceedings',
     links: [
-      { label: 'arXiv', url: 'https://arxiv.org/abs/2611.24440' },
-      { label: 'PDF', url: 'https://arxiv.org/pdf/2611.24440' },
+      {
+        label: 'Paper (PDF)',
+        url: 'https://comp.utm.my/proceeding/wp-content/uploads/sites/2658/2025/01/12-Saad_Sim-Proc24-Iris.pdf',
+      },
+      {
+        label: 'Google Scholar',
+        url: 'https://scholar.google.com/citations?view_op=view_citation&hl=en&user=wttp814AAAAJ&authuser=1&citation_for_view=wttp814AAAAJ:u5HHmVD_uO8C',
+      },
     ],
   },
 ];
