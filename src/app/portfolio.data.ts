@@ -9,7 +9,10 @@ export const publications = [
     venue: 'arXiv',
     citation: 'arXiv:2612.00413 [cs.CR], 2026.',
     type: 'Preprint',
-    links: [{ label: 'arXiv', url: 'https://arxiv.org/abs/2612.00413' }],
+    links: [
+      { label: 'arXiv', url: 'https://arxiv.org/abs/2612.00413' },
+      { label: 'PDF', url: 'https://arxiv.org/pdf/2612.00413' },
+    ],
   },
   {
     title:
