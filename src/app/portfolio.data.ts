@@ -4,6 +4,18 @@ export interface Link {
 }
 export const publications = [
   {
+    title:
+      'NASReplayLab: An Experimental Analysis of Downlink NAS Replay Protection in the srsRAN 4G UE',
+    authors: ['Saad Kabir Uddin', 'Raihan Islam Arnob'],
+    venue: 'arXiv',
+    citation: 'arXiv:2612.05449 [cs.CR], 2026.',
+    type: 'Preprint',
+    links: [
+      { label: 'arXiv', url: 'https://arxiv.org/abs/2612.05449' },
+      { label: 'PDF', url: 'https://arxiv.org/pdf/2612.05449' },
+    ],
+  },
+  {
     title: 'ResiliLoop: Dual-Layer Detection and Mitigation of Sensor Spoofing in Networked Controllers',
     authors: ['Saad Kabir Uddin', 'Raihan Islam Arnob'],
     venue: 'arXiv',

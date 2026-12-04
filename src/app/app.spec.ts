@@ -12,7 +12,10 @@ describe('Academic portfolio', () => {
   it('renders the academic profile and publications', async () => {
     const page = await render();
     expect(page.querySelector('h1')?.textContent).toBe('Saad Kabir Uddin');
-    expect(page.querySelectorAll('#publications article')).toHaveLength(4);
+    const publications = page.querySelectorAll('#publications article');
+    expect(publications).toHaveLength(5);
+    expect(publications[0].querySelector('a[href="https://arxiv.org/abs/2612.05449"]')).not.toBeNull();
+    expect(publications[0].querySelector('a[href="https://arxiv.org/pdf/2612.05449"]')).not.toBeNull();
   });
 
   it('resolves every section link without exposing a specialized CV', async () => {
