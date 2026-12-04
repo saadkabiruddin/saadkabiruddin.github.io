@@ -80,7 +80,8 @@ export const publications = [
 
 export const projects = [
   {
-    title: 'NASReplayLab',
+    title:
+      'NASReplayLab: An Experimental Analysis of Downlink NAS Replay Protection in the srsRAN 4G UE',
     description:
       'Built a software-only LTE testbed to study attach signaling and how an srsRAN 4G device handles duplicate Non-Access Stratum (NAS) messages.',
     details:
