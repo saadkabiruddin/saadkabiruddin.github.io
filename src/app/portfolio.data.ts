@@ -99,7 +99,7 @@ export const projects = [
       'Implemented portable C defense modules for HMAC authentication, replay protection, and physics-based anomaly detection using a model observer and CUSUM. Used Python to analyze four defense configurations across seven scenarios; combined defenses detected bias, ramp, and forgery attacks within 0.2 seconds in preliminary host-based trials.',
     technologies: 'C, C#, Python, MQTT; ESP32/FreeRTOS target',
     links: [
-      { label: 'GitHub', url: 'https://github.com/saadkabiruddin/loopshield' },
+      { label: 'GitHub', url: 'https://github.com/saadkabiruddin/resililoop' },
     ],
   },
   {
